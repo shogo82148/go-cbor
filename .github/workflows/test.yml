@@ -29,7 +29,7 @@ jobs:
         env:
           GOARCH: ${{ matrix.arch }}
       - name: upload coverage
-        uses: codecov/codecov-action@v7.1.1
+        uses: codecov/codecov-action@v7.2.0
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
           flags: ${{ matrix.go }}
